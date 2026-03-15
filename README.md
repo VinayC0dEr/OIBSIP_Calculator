@@ -16,8 +16,5 @@ It can perform basic arithmetic operations like addition, subtraction, multiplic
 - Basic arithmetic operations
 - Responsive design
 
-## Screenshot
-(Add your screenshot here)
-
 ## Author
 Vinay Vishwakarma
