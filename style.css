@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
+
+
+*{
+    box-sizing:border-box;
+    font-family: "DM Mono", monospace;
+    font-weight: 300;
+    font-style: normal;
+    transition: all 0.35s ease;
+    }
+    
+    /* LIGHT THEME */
+    
+    :root{
+    --bg:#ffffff;
+    --calc:#e7e1d4;
+    --display:#1e1f23;
+    --displayText:white;
+    
+    --number:#ef574f;
+    --operator:#7d95ad;
+    --function:#b9b2a6;
+    }
+    
+    /* DARK THEME */
+    
+    body.dark{
+    --bg:#111;
+    --calc:#1d1f22;
+    --display:#d8d0c2;
+    --displayText:black;
+    
+    --number:#ff6a61;
+    --operator:#8aa8c5;
+    --function:#444;
+    }
+    
+    /* PAGE */
+    
+    body{
+    background:var(--bg);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+    }
+    
+    
+    /* THEME TOGGLE */
+    
+    .theme-toggle{
+    margin-bottom:25px;
+    cursor:pointer;
+    position:relative;
+    width:70px;
+    height:35px;
+    border-radius:50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:6px 10px;
+    }
+    
+    body:not(.dark) .theme-toggle{
+    background:#222;
+    color:white;
+    }
+    
+    body.dark .theme-toggle{
+    background:#eee;
+    color:black;
+    }
+    
+    /* toggle knob */
+    
+    .knob{
+    position:absolute;
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    top:3.5px;
+    left:4px;
+    background:white;
+    transition:0.35s;
+    }
+    
+    body.dark .knob{
+    transform:translateX(35px);
+    background:black;
+    }
+    
+    /* icons */
+    
+    .icon{
+    font-size:14px;
+    z-index:1;
+    }
+    
+    
+    /* CALCULATOR */
+    
+    .calculator{
+    width:340px;
+    padding:22px;
+    border-radius:28px;
+    background:var(--calc);
+    box-shadow:0 10px 20px rgba(0,0,0,0.25);
+    }
+    
+    
+    /* DISPLAY */
+    
+    .display{
+    height:110px;
+    border-radius:18px;
+    padding:20px;
+    margin-bottom:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    align-items:flex-end;
+    
+    background:var(--display);
+    color:var(--displayText);
+    }
+    
+    .expression{
+    font-size:13px;
+    opacity:.7;
+    }
+    
+    .result{
+    font-size:32px;
+    }
+    
+    
+    /* GRID */
+    
+    .buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    }
+    
+    
+    /* BUTTONS */
+    
+    button{
+    height:50px;
+    border:none;
+    border-radius:50%;
+    font-size:16px;
+    cursor:pointer;
+    color:white;
+    }
+    
+    button:active{
+    transform:scale(.92);
+    }
+    
+    
+    /* COLORS */
+    
+    .number{
+    background:var(--number);
+    }
+    
+    .operator{
+    background:var(--operator);
+    }
+    
+    .function{
+    background:var(--function);
+    font-size:14px;
+    }
+    
+    .wide{
+    grid-column:span 2;
+    border-radius:25px;
+    }
